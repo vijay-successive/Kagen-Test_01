@@ -1,9 +1,0 @@
-{
-  "name": "updateUser_returns200",
-  "status": "passed",
-  "stage": "finished",
-  "start": 1690120801250,
-  "stop": 1690120801517,
-  "duration": 267,
-  "uuid": "com.apitesting.tests.UserApiTest.updateUser_returns200-1"
-}

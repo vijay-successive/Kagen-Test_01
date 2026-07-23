@@ -1,9 +1,0 @@
-{
-  "name": "getUser_deserializesToModel",
-  "status": "passed",
-  "stage": "finished",
-  "start": 1690120801800,
-  "stop": 1690120802043,
-  "duration": 243,
-  "uuid": "com.apitesting.tests.UserApiTest.getUser_deserializesToModel-1"
-}

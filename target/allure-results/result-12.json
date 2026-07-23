@@ -1,9 +1,0 @@
-{
-  "name": "bodyContainsPasses",
-  "status": "passed",
-  "stage": "finished",
-  "start": 1690120802290,
-  "stop": 1690120802330,
-  "duration": 40,
-  "uuid": "com.apitesting.tests.ResponseValidatorTest.bodyContainsPasses-1"
-}

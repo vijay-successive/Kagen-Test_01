@@ -1,9 +1,0 @@
-{
-  "name": "statusCode200Passes",
-  "status": "passed",
-  "stage": "finished",
-  "start": 1690120802200,
-  "stop": 1690120802234,
-  "duration": 34,
-  "uuid": "com.apitesting.tests.ResponseValidatorTest.statusCode200Passes-1"
-}

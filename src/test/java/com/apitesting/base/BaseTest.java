@@ -29,9 +29,15 @@ public abstract class BaseTest {
     @BeforeAll
     static void globalSetup() {
         ConfigLoader config = ConfigLoader.getInstance();
+        String baseUrl = config.getBaseUrl();
+
+        // Edge case: fail fast if base.url is blank or null
+        if (baseUrl == null || baseUrl.isBlank()) {
+            throw new IllegalArgumentException("base.url must not be blank");
+        }
 
         requestSpec = new RequestSpecBuilder()
-                .setBaseUri(config.getBaseUrl())
+                .setBaseUri(baseUrl)
                 .setContentType(ContentType.JSON)
                 .addFilter(new RequestLoggingFilter())
                 .addFilter(new ResponseLoggingFilter())

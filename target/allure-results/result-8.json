@@ -1,9 +1,0 @@
-{
-  "name": "loadDevConfigByDefault",
-  "status": "passed",
-  "stage": "finished",
-  "start": 1690120802100,
-  "stop": 1690120802145,
-  "duration": 45,
-  "uuid": "com.apitesting.tests.ConfigLoaderTest.loadDevConfigByDefault-1"
-}

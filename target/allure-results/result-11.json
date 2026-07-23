@@ -1,9 +1,0 @@
-{
-  "name": "statusCode404Throws",
-  "status": "passed",
-  "stage": "finished",
-  "start": 1690120802240,
-  "stop": 1690120802283,
-  "duration": 43,
-  "uuid": "com.apitesting.tests.ResponseValidatorTest.statusCode404Throws-1"
-}

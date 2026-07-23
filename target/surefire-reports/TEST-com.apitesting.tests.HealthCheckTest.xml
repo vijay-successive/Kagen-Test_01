@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.apitesting.tests.HealthCheckTest" tests="1" failures="0" errors="0" skipped="0" time="0.245" timestamp="2026-07-23T12:00:00" hostname="localhost">
-  <properties>
-    <property name="java.version" value="17.0.0"/>
-    <property name="maven.version" value="3.8.1"/>
-    <property name="project.name" value="Java API Testing Boilerplate"/>
-  </properties>
-  <testcase classname="com.apitesting.tests.HealthCheckTest" name="apiIsReachable" time="0.245"/>
-</testsuite>

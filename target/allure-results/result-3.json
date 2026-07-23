@@ -1,9 +1,0 @@
-{
-  "name": "getUserById_returns200",
-  "status": "passed",
-  "stage": "finished",
-  "start": 1690120800740,
-  "stop": 1690120800985,
-  "duration": 245,
-  "uuid": "com.apitesting.tests.UserApiTest.getUserById_returns200-1"
-}

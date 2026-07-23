@@ -1,9 +1,0 @@
-{
-  "name": "throwsOnUnknownEnv",
-  "status": "passed",
-  "stage": "finished",
-  "start": 1690120802150,
-  "stop": 1690120802194,
-  "duration": 44,
-  "uuid": "com.apitesting.tests.ConfigLoaderTest.throwsOnUnknownEnv-1"
-}
