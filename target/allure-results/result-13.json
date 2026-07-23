@@ -1,0 +1,9 @@
+{
+  "name": "hasFieldPasses",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1690120802340,
+  "stop": 1690120802379,
+  "duration": 39,
+  "uuid": "com.apitesting.tests.ResponseValidatorTest.hasFieldPasses-1"
+}

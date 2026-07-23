@@ -1,0 +1,9 @@
+{
+  "name": "withBearerTokenAddsAuthHeader",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1690120802400,
+  "stop": 1690120802467,
+  "duration": 67,
+  "uuid": "com.apitesting.tests.RequestBuilderTest.withBearerTokenAddsAuthHeader-1"
+}

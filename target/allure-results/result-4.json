@@ -1,0 +1,9 @@
+{
+  "name": "createUser_returns201",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1690120800990,
+  "stop": 1690120801246,
+  "duration": 256,
+  "uuid": "com.apitesting.tests.UserApiTest.createUser_returns201-1"
+}
