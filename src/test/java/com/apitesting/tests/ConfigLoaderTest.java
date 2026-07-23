@@ -8,7 +8,8 @@ import org.junit.jupiter.api.Test;
 
 import java.lang.reflect.Field;
 
-import static org.junit.jupiter.api.Assertions.*;
+import static org.junit.jupiter.api.Assertions.assertThrows;
+import static org.assertj.core.api.Assertions.assertThat;
 
 /**
  * Unit tests for ConfigLoader singleton utility.
@@ -86,11 +87,9 @@ class ConfigLoaderTest {
         String baseUrl = configLoader.getBaseUrl();
 
         // Assert that the base URL matches what's in config-dev.properties
-        assertEquals(
-                "https://jsonplaceholder.typicode.com",
-                baseUrl,
-                "ConfigLoader should load base URL from config-dev.properties by default"
-        );
+        assertThat(baseUrl)
+                .as("ConfigLoader should load base URL from config-dev.properties by default")
+                .isEqualTo("https://jsonplaceholder.typicode.com");
     }
 
     /**
@@ -122,10 +121,8 @@ class ConfigLoaderTest {
         );
 
         // Verify the exception message contains the expected config filename
-        assertTrue(
-                exception.getMessage().contains("config-unknown-xyz.properties"),
-                "Exception message should contain the missing config filename 'config-unknown-xyz.properties'. " +
-                "Actual message: " + exception.getMessage()
-        );
+        assertThat(exception.getMessage())
+                .as("Exception message should contain the missing config filename")
+                .contains("config-unknown-xyz.properties");
     }
 }
